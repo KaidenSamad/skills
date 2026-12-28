@@ -1,6 +1,8 @@
 # Skills
 
-My library of Claude Code skills. Copy the ones a project needs:
+My library of Claude Code skills. These are the ones I'm currently using, and I plan to add more.
+
+Copy the ones a project needs:
 
 ```bash
 ./add-skill.sh ~/path/to/project tdd grill-me
@@ -83,4 +85,4 @@ The script looks in both folders and copies into `.claude/skills/<name>/`, where
 
 ## Credit
 
-Everything in `mp-skills/` is by [Matt Pocock](https://github.com/mattpocock/skills), under the MIT license in `mp-skills/LICENSE`.
+The skills in `mp-skills/` are by [Matt Pocock](https://github.com/mattpocock/skills), under the MIT license in `mp-skills/LICENSE`.
