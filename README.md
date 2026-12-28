@@ -8,10 +8,11 @@ Copy the ones a project needs:
 ./add-skill.sh ~/path/to/project tdd grill-me
 ```
 
-- `skills/`: my own skills.
+- `ks-skills/`: my own skills.
+- `ks-agents/`: my own agents.
 - `mp-skills/`: skills created by [Matt Pocock](https://github.com/mattpocock/skills), not by me. They are shared under his MIT license, in `mp-skills/LICENSE`.
 
-The script looks in both folders and copies into `.claude/skills/<name>/`, where Claude Code can find them.
+The script looks in both skill folders and copies into `.claude/skills/<name>/`, where Claude Code can find them.
 
 ## Orchestration
 
@@ -81,7 +82,7 @@ The script looks in both folders and copies into `.claude/skills/<name>/`, where
 
 ## Agents
 
-`orchestration` needs the three files in `agents/`. Copy them to the project's `.claude/agents/`.
+`orchestration` needs the three files in `ks-agents/`. Copy them to the project's `.claude/agents/`.
 
 ## Credit
 
