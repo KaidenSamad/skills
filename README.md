@@ -6,13 +6,18 @@ My library of Claude Code skills. Copy the ones a project needs:
 ./add-skill.sh ~/path/to/project tdd grill-me
 ```
 
-Skills sit directly in `skills/<name>/` so Claude Code can find them once copied.
+- `skills/`: my own skills.
+- `mp-skills/`: skills created by [Matt Pocock](https://github.com/mattpocock/skills), not by me. They are shared under his MIT license, in `mp-skills/LICENSE`.
+
+The script looks in both folders and copies into `.claude/skills/<name>/`, where Claude Code can find them.
 
 ## Orchestration
 
 | Skill | Description |
 |---|---|
 | `orchestration` | Coordinate the planner, coder, and reviewer subagents to deliver a feature or change end to end (plan, implement, review, fix). Use when the user asks to build, add, or change something non-trivial in this repo, or says "orchestrate" or "use the agents". |
+
+# Matt Pocock's skills
 
 ## Engineering
 
@@ -78,4 +83,4 @@ Skills sit directly in `skills/<name>/` so Claude Code can find them once copied
 
 ## Credit
 
-Everything except `orchestration` and the agents is by Matt Pocock, under the MIT license in `LICENSE-mattpocock`.
+Everything in `mp-skills/` is by [Matt Pocock](https://github.com/mattpocock/skills), under the MIT license in `mp-skills/LICENSE`.
